@@ -1,4 +1,4 @@
-Format:
+Format:  
 Meeting # - date  
 Member attended - description of what was worked on or discussed  
 
