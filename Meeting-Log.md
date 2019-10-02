@@ -1,8 +1,8 @@
 Format:  
-**Meeting # - date**  
+## Meeting # - date 
 Member attended - description of what was worked on or discussed  
 
-**Meeting 1 - 9/5/2019**
+## Meeting 1 - 9/5/2019 
 Topic: Project release discussion
 Barret - Setup an initial project repository on Github. I started working on setting up the website and all the documentation.  
 
