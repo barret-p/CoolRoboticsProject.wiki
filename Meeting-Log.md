@@ -11,13 +11,13 @@ Ruben - Started working on abstract classes to use for matrix multiplication and
 ## Meeting 2 - 9/25/2019
 ### Researching Possible UI frameworks  
 Barret - Downloaded PyQt to start making UI  
-Edgar - Researched possible UI frameworks, tested Anychart.js, Pygame, and p5.js.
+Edgar - Researched possible UI frameworks, tested Anychart.js, Pygame, and p5.js.  
 Ruben - Researched ways to do the math for the project
 
 ## Meeting 3 - 10/2/2019
 ### Finalizing Project 1 Deliverables  
 Edgar - Finished Website  
 Hannah - Finished Report  
-Mauro & Adam - Finished Calculations, Added to report
+Mauro & Adam - Finished Calculations, Added to report  
 Ruben - Slider bug fixes with some fixes for the trig math in python
 
