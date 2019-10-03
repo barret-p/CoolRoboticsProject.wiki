@@ -15,6 +15,6 @@ Edgar - Researched possible UI frameworks, tested Anychart.js, Pygame, and p5.js
 ## Meeting 3 - 10/2/2019
 ### Finalizing Project 1 Deliverables  
 Edgar - Finished Website
-Hannah - Finished Report
+Hannah - Finished Report  
 Mauro & Adam - Finished Calculations, Added to report
 
