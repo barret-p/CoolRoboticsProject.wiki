@@ -7,6 +7,7 @@ Member attended - description of what was worked on or discussed
 ### Project Release Discussion  
 Barret - Setup an initial project repository on Github. I started working on setting up the website and all the documentation.  
 Ruben - Started working on abstract classes to use for matrix multiplication and link movements
+Hannah - Researched graphics libraries and created an example using AnyChart in Javascript.
 
 ## Meeting 2 - 9/25/2019
 ### Researching Possible UI frameworks  
