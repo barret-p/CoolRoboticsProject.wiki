@@ -28,4 +28,4 @@ Ruben - Slider bug fixes with some fixes for the trig math in python
 
 ## Meeting 1 - 10/20/2019
 ### Planning Project 2
-Ruben, Adam, Barret, Edgar, Hannah, and Mauro - worked on math for inverse kinematics, designed an algorithm to use, and determined a library to use for efficient calculations
+Ruben, Adam, Barret, Edgar, Hannah, and Mauro - worked on math for inverse kinematics, designed an algorithm, and picked a library to use for efficient calculations
