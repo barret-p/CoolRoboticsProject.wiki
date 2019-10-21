@@ -3,6 +3,8 @@ Format:
 ### Topic of discussion
 Member attended - description of what was worked on or discussed  
 
+# Project 1
+
 ## Meeting 1 - 9/5/2019 
 ### Project Release Discussion  
 Barret - Setup an initial project repository on Github. I started working on setting up the website and all the documentation.  
@@ -22,3 +24,8 @@ Hannah - Finished Report
 Mauro & Adam - Finished Calculations, Added to report  
 Ruben - Slider bug fixes with some fixes for the trig math in python
 
+# Project 2
+
+## Meeting 1 - 10/20/2019
+### Planning Project 2
+Ruben, Adam, Barret, Edgar, Hannah, and Mauro - worked on math for inverse kinematics, designed an algorithm to use, and determined a library to use for efficient calculations
