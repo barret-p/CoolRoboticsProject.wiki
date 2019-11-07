@@ -33,3 +33,13 @@ Ruben, Adam, Barret, Edgar, Hannah, and Mauro - worked on math for inverse kinem
 ## Meeting 2 - 10/23/2019
 ### Finishing Project 2
 Ruben, Adam, Barret, Edgar, Hannah, and Mauro - met to finish report, website, meeting log, and push source code to master
+
+# Project 3
+
+## Meeting 1 - 11/3/2019
+### Starting Project 3
+Hannah, Edgar - Began work planning the project. Created a base UI that allows a user to add lights to the space, and a Vehicle class which can be initialized by reading values in from a file
+
+## Meeting 2 - 11/5/2019
+### Math and Graphics for Project 3
+Barret, Ruben, Adam, Hannah, and Mauro - Worked to determine math, flow of values through code all the way from light positions to wheel movement, and graphics of cars moving across the screen
