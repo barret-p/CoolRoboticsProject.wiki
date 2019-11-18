@@ -43,3 +43,9 @@ Hannah, Edgar - Began work planning the project. Created a base UI that allows a
 ## Meeting 2 - 11/5/2019
 ### Math and Graphics for Project 3
 Barret, Ruben, Adam, Hannah, and Mauro - Worked to determine math, flow of values through code all the way from light positions to wheel movement, and graphics of cars moving across the screen
+
+# Project 4
+
+## Meeting 1 - 11/14/2019
+### Discussion
+Barret, Ruben, Adam, Hannah, Mauro, and Edgar - Met in class to discuss the project, help Adam fix a bug, and determine what is left to do.
