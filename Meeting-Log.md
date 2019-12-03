@@ -49,3 +49,9 @@ Barret, Ruben, Adam, Hannah, and Mauro - Worked to determine math, flow of value
 ## Meeting 1 - 11/14/2019
 ### Discussion
 Barret, Ruben, Adam, Hannah, Mauro, and Edgar - Met in class to discuss the project, help Adam fix a bug, and determine what is left to do.
+
+# Project 5
+
+## Meeting 1 - 12/02/2019
+### Coding and Discussion
+Barret, Ruben, Adam, Hannah, Mauro, and Edgar - Met in study room to discuss changes to code.
